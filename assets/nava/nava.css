@@ -372,3 +372,12 @@
   /* Gallery with only two photos (empty photo slots hidden on the live site) */
   .gallery:has(> figure:nth-child(2):last-child){ grid-template-columns:1fr 1fr; }
   .gallery:has(> figure:nth-child(2):last-child) figure:first-child{ grid-row:auto; aspect-ratio:4/3; }
+
+  /* Workshop formats: two by two, descriptions shown, not links */
+  .cards4.ws{ grid-template-columns:repeat(2,1fr); }
+  .cards4.ws .tcard{ cursor:default; }
+  .cards4.ws .tcard:hover{ transform:none; }
+  .cards4.ws .tcard:hover figure img{ transform:none; }
+  .cards4.ws .tcard .d{ display:block; }
+  .cards4.ws .tcard .when{ margin-top:var(--s200); opacity:.85; }
+  @media (max-width:767px){ .cards4.ws{ grid-template-columns:1fr; } }
